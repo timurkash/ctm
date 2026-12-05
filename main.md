@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/kit-logo.webp" alt="КИТ" width="220"></p>
+
 # Карта Изменений и Трансформации
 
 # Changes & Transformation Map
